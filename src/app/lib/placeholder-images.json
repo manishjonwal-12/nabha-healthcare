@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-medical",
+      "description": "Modern telemedicine consultation",
+      "imageUrl": "https://picsum.photos/seed/med1/1200/800",
+      "imageHint": "telemedicine doctor"
+    },
+    {
+      "id": "doctor-avatar",
+      "description": "Professional doctor profile",
+      "imageUrl": "https://picsum.photos/seed/doc1/200/200",
+      "imageHint": "doctor profile"
+    },
+    {
+      "id": "patient-avatar",
+      "description": "Patient profile",
+      "imageUrl": "https://picsum.photos/seed/pat1/200/200",
+      "imageHint": "person profile"
+    },
+    {
+      "id": "hospital-facility",
+      "description": "Modern hospital building",
+      "imageUrl": "https://picsum.photos/seed/hosp1/800/600",
+      "imageHint": "hospital building"
+    }
+  ]
+}
